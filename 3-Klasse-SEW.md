@@ -1,0 +1,27 @@
+# 💻 Softwareentwicklung (SEW) - 3. Klasse
+
+Hier findest du alle Projekte und Übungen für das Fach **SEW** im Schuljahr 2025/26.
+
+---
+
+## 📅 1. Semester
+*Hier die Projekte aus dem Wintersemester eintragen.*
+
+* [Delegates Exercise](https://github.com/HTL-Projekte/delegates-exercise) – Übung zu Methodenverweisen und Callback-Funktionen in C# (@lelewithheart)
+---
+
+## 📅 2. Semester
+*Hier die Projekte aus dem Sommersemester eintragen.*
+
+* *Noch keine Einträge vorhanden.*
+ ---
+
+## 🛠️ Anleitung für diese Seite
+1. Klicke oben rechts auf **"Edit"**.
+2. Suche das aktuelle Semester.
+3. Füge eine neue Zeile nach diesem Schema hinzu:
+   `* [Name](URL) – Beschreibung (@Nutzername)`
+4. Speichere die Seite mit **"Save Page"**.
+
+> [!TIP]
+> Hast du Fragen zu einem Projekt? Klicke auf den @Nutzername, um das Profil des Erstellers zu sehen oder erstelle ein Issue im jeweiligen Repository!
