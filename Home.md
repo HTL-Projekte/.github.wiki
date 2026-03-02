@@ -31,7 +31,7 @@ Falls ein Fach oder eine Schulstufe noch fehlt, kannst du sie in wenigen Sekunde
 
 1. **In Sidebar eintragen:** Öffne die [[_Sidebar]] im Bearbeitungsmodus und füge den Link hinzu (z. B. `[[2-Klasse-NWTK]]`).
 2. **Seite erstellen:** Klicke auf den neuen Link in der Sidebar.
-3. **Vorlage nutzen:** Kopiere den Inhalt von der **[[Vorlage-Fachseite]]** und füge ihn auf der neuen Seite ein.
+3. **Vorlage nutzen:** Kopiere den Inhalt von der **[[Seiten-Template]]** und füge ihn auf der neuen Seite ein.
 4. **Anpassen:** Ändere nur noch den Namen des Fachs und der Klasse im Text – fertig!
 
 ---
