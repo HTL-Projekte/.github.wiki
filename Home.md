@@ -25,6 +25,17 @@ Du möchtest deine eigenen Projekte hier verlinken oder neue Repositories erstel
 
 ---
 
+## ❓ Gibt es eine Seite, die du suchst, nicht?
+
+Falls ein Fach oder eine Schulstufe noch fehlt, kannst du sie in wenigen Sekunden selbst anlegen:
+
+1. **In Sidebar eintragen:** Öffne die [[_Sidebar]] im Bearbeitungsmodus und füge den Link hinzu (z. B. `[[2-Klasse-NWTK]]`).
+2. **Seite erstellen:** Klicke auf den neuen Link in der Sidebar.
+3. **Vorlage nutzen:** Kopiere den Inhalt von der **[[Vorlage-Fachseite]]** und füge ihn auf der neuen Seite ein.
+4. **Anpassen:** Ändere nur noch den Namen des Fachs und der Klasse im Text – fertig!
+
+---
+
 ## 📝 Mitwirken & Regeln
 
 Sobald du Mitglied bist, kannst du das Wiki erweitern. Bitte beachte dabei unsere zwei wichtigsten Hilfeseiten:
