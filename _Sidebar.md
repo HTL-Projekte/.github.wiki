@@ -29,3 +29,4 @@
 ### 📖 Hilfe
 * [[Regeln-Abgaben]]
 * [[Markdown-Guide]]
+* [[Seiten-Template]]
