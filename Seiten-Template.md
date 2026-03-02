@@ -20,7 +20,7 @@ Hier findest du alle Projekte und Übungen für das Fach **[Fach-Name]** im Schu
 1. Klicke oben rechts auf **"Edit"**.
 2. Suche das aktuelle Semester.
 3. Füge eine neue Zeile nach diesem Schema hinzu:
-   `* [Name](URL) – Beschreibung (@Nutzername)`
+   `* [Name](URL) – Beschreibung ([@Nutzername](Link zu deinem Profil))`
 4. Speichere die Seite mit **"Save Page"**.
 
 > [!TIP]
