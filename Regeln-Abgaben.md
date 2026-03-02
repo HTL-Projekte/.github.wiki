@@ -18,7 +18,7 @@ Jedes Repository sollte eine kurze `README.md` enthalten, die folgende Infos lie
 
 ## 3. Struktur im Wiki-Eintrag
 Wenn du dein Projekt im Wiki unter deiner Klasse einträgst, nutze bitte immer dieses Format:
-`* [Projekt-Name](Link) – Kurze Beschreibung (von @DeinGitHubName)`
+`* [Projekt-Name](Link) – Kurze Beschreibung (von [@DeinGitHubName](Link zu deinem Account))`
 
 > **Warum der Name?** So können Mitschüler dich bei Fragen direkt auf GitHub erwähnen (mentions) oder wissen, wen sie in der Schule ansprechen können.
 
