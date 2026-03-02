@@ -7,7 +7,7 @@ Hier findest du alle Projekte und Übungen für das Fach **[Fach-Name]** im Schu
 ## 📅 1. Semester
 *Hier die Projekte aus dem Wintersemester eintragen.*
 
-* [Projekt-Name](Link) – Kurze Beschreibung (@DeinUsername)
+* [Projekt-Name](Link) – Kurze Beschreibung ([@DeinUsername](Link zu deinem Profil))
 ---
 
 ## 📅 2. Semester
