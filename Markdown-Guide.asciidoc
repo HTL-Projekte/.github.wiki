@@ -1,0 +1,71 @@
+# 📝 Markdown Guide
+
+Markdown ist eine einfache Sprache, um Texte zu formatieren. Hier ist alles, was du für unser Wiki und deine Projekt-Dokumentation wissen musst.
+
+---
+
+## 🏗️ Struktur & Text
+# H1 Überschrift (Nur eine pro Seite)
+## H2 Fach oder Thema
+### H3 Unterkategorie
+
+**Fetter Text** für Wichtiges, *kursiver Text* für Anmerkungen.
+
+---
+
+## 🔗 Links & Erwähnungen
+Das wichtigste Format für unser Wiki:
+`[Link Text](URL)`
+*Beispiel:* `[Linq-Übung](https://github.com/HTL-Projekte/linq-basics)`
+
+**User erwähnen:**
+Einfach `@Nutzername` schreiben. GitHub verlinkt das Profil automatisch und benachrichtigt die Person.
+
+---
+
+## 💻 Code-Blöcke
+Für Befehle oder Code-Snippets in deiner README:
+
+Einzeilig: `dotnet run` (mit Backticks \` )
+
+Mehrzeilig (mit Syntax-Highlighting):
+```csharp
+public void HelloHTL() {
+    Console.WriteLine("Hello World!");
+}
+
+```
+
+---
+
+## 📋 Listen
+
+* Punkt 1
+* Punkt 2
+* Unterpunkt (mit Tab eingerückt)
+
+
+
+---
+
+## 💡 GitHub Specials (Admonitions)
+
+Diese Boxen sind super, um auf Besonderheiten in deinem Projekt hinzuweisen:
+
+> [!NOTE]
+> Nützliche Informationen, die man beim Lesen beachten sollte.
+
+> [!IMPORTANT]
+> Entscheidende Informationen, damit das Projekt überhaupt läuft.
+
+> [!WARNING]
+> Warnung vor Fehlern (z.B. "Datenbank muss vorher gestartet sein").
+
+---
+
+## 🖼️ Bilder einbinden
+
+Falls du einen Screenshot deines Projekts zeigen willst:
+`![Alternativer Text](Link-zum-Bild)`
+
+*Tipp: Du kannst Bilder einfach per Drag & Drop in das GitHub-Editierfenster ziehen, GitHub lädt sie dann automatisch hoch!*
