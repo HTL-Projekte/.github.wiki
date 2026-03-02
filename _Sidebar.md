@@ -12,6 +12,10 @@
 * [[3-Klasse-SEW]]
 * [[3-Klasse-MEDT]]
 
+#### **2. Klasse**
+
+#### **1. Klasse**
+
 ---
 
 ### 🗄️ Archiv
