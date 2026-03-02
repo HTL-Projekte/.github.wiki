@@ -7,7 +7,7 @@ Hier findest du alle Projekte und Übungen für das Fach **SEW** im Schuljahr 20
 ## 📅 1. Semester
 *Hier die Projekte aus dem Wintersemester eintragen.*
 
-* [Delegates Exercise](https://github.com/HTL-Projekte/delegates-exercise) – Übung zu Methodenverweisen und Callback-Funktionen in C# (@lelewithheart)
+* [Delegates Exercise](https://github.com/HTL-Projekte/delegates-exercise) – Übung zu Methodenverweisen und Callback-Funktionen in C# ([@lelewithheart](https://github.com/lelewithheart))
 ---
 
 ## 📅 2. Semester
