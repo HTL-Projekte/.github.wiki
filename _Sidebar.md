@@ -2,17 +2,11 @@
 
 ---
 
-### 📅 Schuljahr 2024/25
+### 📅 Schuljahr 2025/26
 
 #### **5. Klasse**
-* [[5-Klasse-SEW]]
-* [[5-Klasse-MEDT]]
-* [[5-Klasse-SYT]]
 
 #### **4. Klasse**
-* [[4-Klasse-SEW]]
-* [[4-Klasse-MEDT]]
-* [[4-Klasse-SYT]]
 
 #### **3. Klasse**
 * [[3-Klasse-SEW]]
@@ -21,8 +15,7 @@
 ---
 
 ### 🗄️ Archiv
-* [[Schuljahr-23-24]]
-* [[Schuljahr-22-23]]
+* Noch nichts vorhanden
 
 ---
 
