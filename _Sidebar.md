@@ -19,7 +19,7 @@
 
 ---
 
-### 🗄️ Archiv
+### 🗄️ Resources
 * Noch nichts vorhanden
 
 ---
