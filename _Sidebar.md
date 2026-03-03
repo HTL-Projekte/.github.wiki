@@ -1,5 +1,6 @@
 ### [🏠 Home](Home)
-
+---
+[[Git-Intro]]
 ---
 
 ### 📅 Schuljahr 2025/26
