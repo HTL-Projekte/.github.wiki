@@ -8,7 +8,7 @@ Hier findest du eine Übersicht aller Repositories in unserer Organisation, die 
 
 Sammlung von fertigen Umgebungen, um lokal sofort loslegen zu können.
 
-* **[common-docker-setups](https://www.google.com/search?q=LINK_ZUM_REPO):** Enthält *docker-compose.yml* Dateien für MSSQL, PostgreSQL, MariaDB und Redis.
+* **[Common Docker Setups](https://github.com/HTL-Projekte/Docker-Setups):** Enthält *docker-compose.yml* Dateien für MSSQL, PostgreSQL, MariaDB und Redis.
 * **[dev-environments](https://www.google.com/search?q=LINK_ZUM_REPO):** Setups für Dev-Container (VS Code) oder spezielle Compiler-Umgebungen.
 
 ---
