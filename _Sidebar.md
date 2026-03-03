@@ -19,8 +19,7 @@
 
 ---
 
-### 🗄️ Resources
-* Noch nichts vorhanden
+### 🗄️ [[Resources]]
 
 ---
 
