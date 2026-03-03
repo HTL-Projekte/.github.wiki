@@ -24,6 +24,7 @@
 ---
 
 ### 📖 Hilfe
+* [[Allgemeine-Regeln]]
 * [[Regeln-Abgaben]]
 * [[Markdown-Guide]]
 * [[Seiten-Template]]
