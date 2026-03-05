@@ -15,7 +15,7 @@ Hier findest du alle Projekte und Übungen für das Fach **SEW** im Schuljahr 20
 
 * [Delegates Exercise](https://github.com/HTL-Projekte/delegates-exercise) – Übung zu Methodenverweisen und Callback-Funktionen in C# ([@lelewithheart](https://github.com/lelewithheart))
 * [Linq Basics](https://github.com/HTL-Projekte/linq-basics) – Grundlagen von Language Integrated Query (LINQ) in C# ([@lelewithheart](https://github.com/lelewithheart))
-* [EntityFramework Todo App](https://github.com/HTL-Projekte/2526_3Klasse_SEW_Semester2_EntityFramework-Todo-App) – Verwaltung von Hausübungen mit LINQ-Abfragen und Entity Framework Core für effiziente Datenspeicherung. ([@Artorius-Lex] (https://github.com/Artorius-Lex))
+* [EntityFramework Todo App](https://github.com/HTL-Projekte/2526_3Klasse_SEW_Semester2_EntityFramework-Todo-App) – Verwaltung von Hausübungen mit LINQ-Abfragen und Entity Framework Core für effiziente Datenspeicherung. ([@Artorius-Lex](https://github.com/Artorius-Lex))
  ---
 
 ## 🛠️ Anleitung für diese Seite
